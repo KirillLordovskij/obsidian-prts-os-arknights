@@ -13,6 +13,9 @@ A standalone, dark tactical theme for [Obsidian](https://obsidian.md/) inspired 
 - **Built-in Widgets:** Progress bars, status pills, tactical frames, Bento tiles, timelines, and stat/skill cards.
 - **Image Modifiers:** `#portrait`, `#left`, `#blueprint`, `#prts`.
 
+![PRTS OS Preview](preview-1.png)
+![PRTS OS Preview](preview-7.png)
+
 ## Installation
 
 ### Obsidian Community Themes (Recommended)
@@ -50,6 +53,9 @@ cssclasses:
 | `leithanien` | **Leithanien** | `sargon` | **Sargon** |
 | `victoria` | **Victoria** | `siracusa` | **Siracusa** |
 | `babel` | **Babel** | `sweep` | **S.W.E.E.P.** |
+
+![PRTS OS Preview](preview-3.png)
+![PRTS OS Preview](preview-6.png)
 
 ## Disclaimer
 This is an unofficial, non-commercial fan project. **Arknights**, PRTS, and all related names and faction emblems are trademarks and intellectual property of **Hypergryph** / **Yostar**.
