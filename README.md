@@ -5,6 +5,14 @@
 A standalone, dark tactical theme for [Obsidian](https://obsidian.md/) inspired by the **Arknights** (PRTS) interface. Features a clean graphite base (`Rhodes Island`) and **23 switchable faction sub-themes** via `cssclasses`, complete with adaptive window chrome (`:has()`), custom callouts, tactical widgets, and an optional script/linguistics module.
 
 ![PRTS OS Preview](screenshot.png)
+## Gallery / Галерея
+
+| | |
+| :---: | :---: |
+| ![Preview 1](preview-1.png) | ![Preview 2](preview-2.png) |
+| ![Preview 3](preview-3.png) | ![Preview 4](preview-4.png) |
+| ![Preview 5](preview-5.png) | ![Preview 6](preview-6.png) |
+| ![Preview 7](preview-7.png) | ![Preview 8](preview-8.png) |
 
 ## Features
 - **24 Visual Profiles:** 1 default Rhodes Island base + 23 Terra faction sub-themes with distinct color palettes, backgrounds, typography, and stamps.
@@ -12,9 +20,6 @@ A standalone, dark tactical theme for [Obsidian](https://obsidian.md/) inspired 
 - **Custom Callouts & Layout:** `dossier`, `comms`, `infobox`, `multi-column`, `sarkaz-script`, `phonetics`, plus `prts-wide` and `prts-cards` layout classes.
 - **Built-in Widgets:** Progress bars, status pills, tactical frames, Bento tiles, timelines, and stat/skill cards.
 - **Image Modifiers:** `#portrait`, `#left`, `#blueprint`, `#prts`.
-
-![PRTS OS Preview](preview-1.png)
-![PRTS OS Preview](preview-7.png)
 
 ## Installation
 
@@ -53,9 +58,6 @@ cssclasses:
 | `leithanien` | **Leithanien** | `sargon` | **Sargon** |
 | `victoria` | **Victoria** | `siracusa` | **Siracusa** |
 | `babel` | **Babel** | `sweep` | **S.W.E.E.P.** |
-
-![PRTS OS Preview](preview-3.png)
-![PRTS OS Preview](preview-6.png)
 
 ## Disclaimer
 This is an unofficial, non-commercial fan project. **Arknights**, PRTS, and all related names and faction emblems are trademarks and intellectual property of **Hypergryph** / **Yostar**.
