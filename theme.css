@@ -1799,19 +1799,55 @@ body.theme-dark .markdown-rendered pre > button.copy-code-button:hover{
     color: var(--prts-h1-text);
 }
 
-/* Image modifiers */
-img[src*="#prts"] { filter: invert(1) hue-rotate(180deg) sepia(1) hue-rotate(160deg) brightness(1.2); mix-blend-mode: screen; opacity: 0.85; }
-img[src*="#portrait"] {
-    float: right; max-width: 260px; margin: 0 0 16px 24px;
-    background: linear-gradient(180deg, rgba(17, 24, 35, 0.9) 0%, rgba(var(--prts-accent-rgb), 0.18) 100%);
-    border: 1px solid var(--prts-ui-accent); border-bottom: 3px solid var(--prts-accent);
-    padding: 6px; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7); clip-path: var(--prts-clip);
+/* Image modifiers: поддержка и #mod в src, и |mod в alt/embed */
+body.theme-dark :is(
+  img[src*="#prts"],
+  .internal-embed[alt*="prts" i] img,
+  .internal-embed[src*="#prts"] img
+) {
+  filter: invert(1) hue-rotate(180deg) sepia(1) hue-rotate(160deg) brightness(1.2);
+  mix-blend-mode: screen;
+  opacity: 0.85;
 }
-img[src*="#left"] { float: left; max-width: 260px; margin: 0 24px 16px 0; border: 1px solid var(--prts-ui-accent); border-left: 3px solid var(--prts-accent); }
-img[src*="#blueprint"] {
-    background-color: #08121e; border: 1px solid var(--prts-accent); padding: 8px;
-    filter: grayscale(100%) contrast(150%) invert(100%) sepia(100%) saturate(300%) hue-rotate(165deg) brightness(0.95);
-    box-shadow: inset 0 0 20px rgba(var(--prts-accent-rgb), 0.2);
+
+body.theme-dark :is(
+  img[src*="#portrait"],
+  .internal-embed[alt*="portrait" i] img,
+  .internal-embed[src*="#portrait"] img
+) {
+  float: right;
+  max-width: 260px;
+  margin: 0 0 16px 24px;
+  background: linear-gradient(180deg, rgba(17, 24, 35, 0.9) 0%, rgba(var(--prts-accent-rgb), 0.18) 100%);
+  border: 1px solid var(--prts-ui-accent);
+  border-bottom: 3px solid var(--prts-accent);
+  padding: 6px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+  clip-path: var(--prts-clip);
+}
+
+body.theme-dark :is(
+  img[src*="#left"],
+  .internal-embed[alt*="left" i] img,
+  .internal-embed[src*="#left"] img
+) {
+  float: left;
+  max-width: 260px;
+  margin: 0 24px 16px 0;
+  border: 1px solid var(--prts-ui-accent);
+  border-left: 3px solid var(--prts-accent);
+}
+
+body.theme-dark :is(
+  img[src*="#blueprint"],
+  .internal-embed[alt*="blueprint" i] img,
+  .internal-embed[src*="#blueprint"] img
+) {
+  background-color: #08121e;
+  border: 1px solid var(--prts-accent);
+  padding: 8px;
+  filter: grayscale(100%) contrast(150%) invert(100%) sepia(100%) saturate(300%) hue-rotate(165deg) brightness(0.95);
+  box-shadow: inset 0 0 20px rgba(var(--prts-accent-rgb), 0.2);
 }
 
 /* Progress bars */
