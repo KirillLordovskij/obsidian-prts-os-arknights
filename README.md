@@ -6,6 +6,15 @@ A standalone, dark tactical theme for [Obsidian](https://obsidian.md/) inspired 
 
 ![PRTS OS Preview](screenshot.png)
 
+## Gallery / Галерея
+
+| | |
+| :---: | :---: |
+| ![Preview 1](preview-1.png) | ![Preview 2](preview-2.png) |
+| ![Preview 3](preview-3.png) | ![Preview 4](preview-4.png) |
+| ![Preview 5](preview-5.png) | ![Preview 6](preview-6.png) |
+| ![Preview 7](preview-7.png) | ![Preview 8](preview-8.png) |
+
 ## Features
 - **24 Visual Profiles:** 1 default Rhodes Island base + 23 Terra faction sub-themes with distinct color palettes, backgrounds, typography, and stamps.
 - **Adaptive Interface Chrome:** Active tab, status bar, and accent highlights automatically synchronize with the currently opened note's faction.
