@@ -1800,7 +1800,7 @@ body.theme-dark .markdown-rendered pre > button.copy-code-button:hover{
 }
 
 /* Image modifiers: поддержка и #mod в src, и |mod в alt/embed */
-body.theme-dark :is(
+/* body.theme-dark :is(
   img[src*="#prts"],
   .internal-embed[alt*="prts" i] img,
   .internal-embed[src*="#prts"] img
@@ -1808,7 +1808,7 @@ body.theme-dark :is(
   filter: invert(1) hue-rotate(180deg) sepia(1) hue-rotate(160deg) brightness(1.2);
   mix-blend-mode: screen;
   opacity: 0.85;
-}
+} */
 
 body.theme-dark :is(
   img[src*="#portrait"],
