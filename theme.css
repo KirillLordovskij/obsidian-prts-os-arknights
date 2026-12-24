@@ -1799,21 +1799,21 @@ body.theme-dark .markdown-rendered pre > button.copy-code-button:hover{
     color: var(--prts-h1-text);
 }
 
-/* Image modifiers: поддержка и #mod в src, и |mod в alt/embed */
-/* body.theme-dark :is(
+/* Image modifiers: поддержка #mod и |mod без ложных срабатываний на имена файлов и embed-заметки */
+body.theme-dark :is(
   img[src*="#prts"],
-  .internal-embed[alt*="prts" i] img,
-  .internal-embed[src*="#prts"] img
+  .image-embed[src*="#prts"] > img,
+  .image-embed[alt~="prts" i]:not([alt$=".png" i]):not([alt$=".jpg" i]):not([alt$=".jpeg" i]):not([alt$=".webp" i]):not([alt$=".gif" i]):not([alt$=".svg" i]) > img
 ) {
-  filter: invert(1) hue-rotate(180deg) sepia(1) hue-rotate(160deg) brightness(1.2);
+  filter: grayscale(100%) sepia(100%) hue-rotate(155deg) saturate(260%) contrast(1.15) brightness(1.05) drop-shadow(0 0 8px rgba(var(--prts-accent-rgb), 0.45));
   mix-blend-mode: screen;
-  opacity: 0.85;
-} */
+  opacity: 0.88;
+}
 
 body.theme-dark :is(
   img[src*="#portrait"],
-  .internal-embed[alt*="portrait" i] img,
-  .internal-embed[src*="#portrait"] img
+  .image-embed[src*="#portrait"] > img,
+  .image-embed[alt~="portrait" i]:not([alt$=".png" i]):not([alt$=".jpg" i]):not([alt$=".jpeg" i]):not([alt$=".webp" i]):not([alt$=".gif" i]):not([alt$=".svg" i]) > img
 ) {
   float: right;
   max-width: 260px;
@@ -1828,8 +1828,8 @@ body.theme-dark :is(
 
 body.theme-dark :is(
   img[src*="#left"],
-  .internal-embed[alt*="left" i] img,
-  .internal-embed[src*="#left"] img
+  .image-embed[src*="#left"] > img,
+  .image-embed[alt~="left" i]:not([alt$=".png" i]):not([alt$=".jpg" i]):not([alt$=".jpeg" i]):not([alt$=".webp" i]):not([alt$=".gif" i]):not([alt$=".svg" i]) > img
 ) {
   float: left;
   max-width: 260px;
@@ -1840,8 +1840,8 @@ body.theme-dark :is(
 
 body.theme-dark :is(
   img[src*="#blueprint"],
-  .internal-embed[alt*="blueprint" i] img,
-  .internal-embed[src*="#blueprint"] img
+  .image-embed[src*="#blueprint"] > img,
+  .image-embed[alt~="blueprint" i]:not([alt$=".png" i]):not([alt$=".jpg" i]):not([alt$=".jpeg" i]):not([alt$=".webp" i]):not([alt$=".gif" i]):not([alt$=".svg" i]) > img
 ) {
   background-color: #08121e;
   border: 1px solid var(--prts-accent);
@@ -1878,10 +1878,10 @@ body.theme-dark .markdown-rendered progress.crit::-webkit-progress-value{
    12. EMBEDDED CONTROLS (NOTE BUTTONS, INPUTS, META BIND)
 ========================================================= */
 body.theme-dark .markdown-rendered button:not(.copy-code-button):not(.metadata-add-button),
-body.theme-dark .mb-button-inner{
-    background: rgba(var(--prts-accent-rgb), 0.09);
+body.theme-dark .mb-button-inner {
+    background: rgba(var(--prts-accent-rgb), 0.07);
     color: var(--prts-accent);
-    border: 1px solid rgba(var(--prts-accent-rgb), 0.55);
+    border: 1px solid rgba(var(--prts-accent-rgb), 0.38);
     font-family: var(--font-prts);
     font-size: 0.8em;
     font-weight: 600;
@@ -1893,8 +1893,26 @@ body.theme-dark .mb-button-inner{
     transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
     clip-path: polygon(0 0, calc(100% - 7px) 0, 100% 7px, 100% 100%, 0 100%);
 }
+
+/* Голубое выделение активной/нажатой кнопки */
+body.theme-dark .markdown-rendered button:not(.copy-code-button):not(.metadata-add-button):is(
+    [class*="active"]:not([class*="inactive"]),
+    [class*="selected"]:not([class*="unselected"]),
+    .on, .is-on, .current, .checked, .mod-cta,
+    [aria-pressed="true"], [aria-selected="true"], [data-active="true"]
+),
+body.theme-dark .mb-button-inner:is(
+    [class*="active"]:not([class*="inactive"]),
+    [class*="selected"]:not([class*="unselected"])
+) {
+    background: rgba(var(--prts-accent-rgb), 0.28);
+    border-color: var(--prts-accent);
+    color: #ffffff;
+    box-shadow: inset 0 0 16px rgba(var(--prts-accent-rgb), 0.42), inset 0 0 0 1px rgba(var(--prts-accent-rgb), 0.65);
+}
+
 body.theme-dark .markdown-rendered button:not(.copy-code-button):not(.metadata-add-button):hover,
-body.theme-dark .mb-button-inner:hover{
+body.theme-dark .mb-button-inner:hover {
     background: var(--prts-accent);
     border-color: var(--prts-accent);
     color: var(--prts-h1-text);
